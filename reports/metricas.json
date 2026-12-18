@@ -1,0 +1,89 @@
+{
+  "kpis": {
+    "periodo": "2024-01 a 2025-03",
+    "monto_desembolsado_billones": 16.9,
+    "numero_creditos": 1853636,
+    "ticket_promedio_millones": 9.12,
+    "tasa_ponderada_pct": 35.34,
+    "ticket_promedio_entidades_millones": 31.53,
+    "correlacion_ticket_tasa_entidades": -0.77,
+    "participacion_top5_pct": 75.41,
+    "indice_HHI": 1644.0,
+    "lider": "Banagrario (33.22%)"
+  },
+  "pronostico_backtest": [
+    {
+      "clave": "gbm",
+      "modelo": "Gradient Boosting global",
+      "WAPE_series_%": 11.0,
+      "MAPE_total_mercado_%": 8.88
+    },
+    {
+      "clave": "ingenuo",
+      "modelo": "Ingenuo (mes anterior)",
+      "WAPE_series_%": 12.01,
+      "MAPE_total_mercado_%": 10.46
+    },
+    {
+      "clave": "media3",
+      "modelo": "Media móvil 3 meses",
+      "WAPE_series_%": 9.59,
+      "MAPE_total_mercado_%": 7.69
+    }
+  ],
+  "pronostico_modelo_elegido": "Media móvil 3 meses",
+  "pronostico_billones": {
+    "2025-04": 1.213,
+    "2025-05": 1.184,
+    "2025-06": 1.159
+  },
+  "modelo_tasa": {
+    "Línea base (promedio por rango)": {
+      "MAE_pp": 4.67,
+      "R2": 0.881
+    },
+    "Ridge (lineal)": {
+      "MAE_pp": 1.86,
+      "R2": 0.981
+    },
+    "Gradient Boosting": {
+      "MAE_pp": 1.81,
+      "R2": 0.981
+    }
+  },
+  "importancia_variables_tasa": {
+    "producto": 0.665,
+    "rango_smlmv": 0.117,
+    "entidad": 0.098,
+    "log_ticket": 0.084,
+    "tipo_persona": 0.015,
+    "region": 0.005,
+    "mes_del_anio": -0.0
+  },
+  "segmentacion_silhouette": {
+    "2": 0.399,
+    "3": 0.493,
+    "4": 0.548,
+    "5": 0.524,
+    "6": 0.473
+  },
+  "segmentos": {
+    "AV Villas": "Banca empresarial de alto ticket",
+    "Banagrario": "Líder de volumen (banca de fomento)",
+    "Bancamia S.A.": "Microfinancieras de alta tasa",
+    "Bancien": "Banca universal / ticket medio",
+    "Banco Caja Social S.A.": "Banca universal / ticket medio",
+    "Banco Coomeva": "Banca universal / ticket medio",
+    "Banco Finandina": "Banca universal / ticket medio",
+    "Banco Mundo Mujer S.A.": "Microfinancieras de alta tasa",
+    "Banco Popular": "Banca universal / ticket medio",
+    "Banco W S.A.": "Microfinancieras de alta tasa",
+    "Banco de Bogota": "Banca universal / ticket medio",
+    "Banco de Occidente": "Banca empresarial de alto ticket",
+    "Bancolombia": "Banca universal / ticket medio",
+    "Coopcentral": "Banca universal / ticket medio",
+    "Davibank": "Banca empresarial de alto ticket",
+    "GM Financial Colombia": "Banca empresarial de alto ticket",
+    "Mibanco S.A.": "Microfinancieras de alta tasa"
+  }
+}
